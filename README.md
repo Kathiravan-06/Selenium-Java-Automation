@@ -20,3 +20,10 @@ seleniumautomation/
 ├── README.md
 ├── src/main/java/com/selenium/App.java
 └── src/test/java/com/selenium/AppTest.java
+
+## Demo Video
+👉 https://github.com/user-attachments/assets/b032aff4-7905-4d05-9410-9f09f29ba7d8
+
+
+
+
